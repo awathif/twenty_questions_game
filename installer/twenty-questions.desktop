@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Twenty Questions Field Club
+Comment=Ask questions, solve a mystery
+Exec=AppRun
+Icon=twenty-questions
+Terminal=false
+Categories=Game;
